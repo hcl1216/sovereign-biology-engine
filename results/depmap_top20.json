@@ -1,0 +1,29 @@
+{
+  "experiment": "depmap_pharmacogenomic_prediction",
+  "n_cell_lines": 1208,
+  "n_genes_tested": 14483,
+  "esm_embeddings": 373524,
+  "summary": {"r_above_0": 7275, "r_above_0.1": 1348, "r_above_0.2": 170, "r_above_0.3": 38},
+  "top_20": [
+    {"gene": "KRAS", "r": 0.733, "p": 9.47e-30, "type": "oncogene"},
+    {"gene": "NRAS", "r": 0.709, "p": 4.24e-27, "type": "oncogene"},
+    {"gene": "GMCL2", "r": 0.653, "p": 6.85e-22},
+    {"gene": "H3C10", "r": 0.626, "p": 9.01e-20},
+    {"gene": "BRAF", "r": 0.622, "p": 1.94e-19, "type": "oncogene"},
+    {"gene": "NOTCH1", "r": 0.523, "p": 3.05e-13, "type": "oncogene"},
+    {"gene": "WSB2", "r": 0.499, "p": 4.75e-12},
+    {"gene": "SIGMAR1", "r": 0.494, "p": 9.01e-12},
+    {"gene": "RHOB", "r": 0.490, "p": 1.34e-11},
+    {"gene": "GTPBP2", "r": 0.489, "p": 1.48e-11},
+    {"gene": "BEST3", "r": 0.487, "p": 1.86e-11},
+    {"gene": "ECHS1", "r": 0.464, "p": 2.08e-10},
+    {"gene": "BMI1", "r": 0.451, "p": 7.66e-10, "type": "oncogene"},
+    {"gene": "BCL6", "r": 0.442, "p": 1.73e-09, "type": "oncogene"},
+    {"gene": "NFKBIE", "r": 0.374, "p": 5.34e-07},
+    {"gene": "EML5", "r": 0.368, "p": 8.37e-07},
+    {"gene": "RRAS2", "r": 0.365, "p": 1.06e-06, "type": "oncogene"},
+    {"gene": "SIRPB1", "r": 0.358, "p": 1.82e-06},
+    {"gene": "TP53", "r": 0.341, "p": 5.71e-06, "type": "tumour_suppressor"},
+    {"gene": "STXBP5", "r": 0.337, "p": 7.64e-06}
+  ]
+}

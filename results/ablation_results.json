@@ -1,0 +1,18 @@
+{
+  "experiment": "metabolomics_ablation",
+  "results": [
+    {"name": "A1: Expression only", "r03": 148, "r05": 26, "r07": 2},
+    {"name": "A2: + Binary mutations", "r03": 164, "r05": 37, "r07": 2, "delta_r03": 16, "delta_r05": 11},
+    {"name": "A3: + ESM-2 embeddings", "r03": 165, "r05": 33, "r07": 1, "delta_r03": 1, "delta_r05": -4},
+    {"name": "A4: + GNN embeddings", "r03": 147, "r05": 33, "r07": 1, "delta_r03": -18, "delta_r05": 0},
+    {"name": "A5: Ensemble (5 seeds)", "r03": 168, "r05": 46, "r07": 2, "delta_r03": 20, "delta_r05": 20}
+  ],
+  "champion_v18": {"r03": 176, "r05": 52, "r07": 1, "note": "Adds PCA + CAMP pretrain + Shorthouse multi-task"},
+  "top_improved_by_mutations": [
+    {"metabolite": "glycine", "expr_r": 0.113, "full_r": 0.327, "gain": 0.214},
+    {"metabolite": "C36:3 PC", "expr_r": 0.214, "full_r": 0.415, "gain": 0.201},
+    {"metabolite": "thymidine", "expr_r": 0.253, "full_r": 0.418, "gain": 0.165},
+    {"metabolite": "fumarate", "expr_r": 0.252, "full_r": 0.381, "gain": 0.129},
+    {"metabolite": "succinate", "expr_r": 0.141, "full_r": 0.269, "gain": 0.128}
+  ]
+}

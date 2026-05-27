@@ -1,0 +1,14 @@
+{
+  "experiment": "perturbation_architecture_comparison",
+  "description": "Seven GNN architectures tested. Simple SAGEConv + learnable embeddings = ceiling.",
+  "baseline": {"architecture": "SAGEConv + STRING + learnable embeddings", "mean_r": 0.273},
+  "experiments": [
+    {"name": "SAGEConv + STRING (baseline)", "mean_r": 0.273, "finding": "Nothing beats this"},
+    {"name": "Geneformer gated + STRING", "mean_r": 0.266, "finding": "Gate chose 58% learnable, 42% Geneformer"},
+    {"name": "STRING + TF regulatory edges", "mean_r": 0.272, "finding": "TF edges neutral"},
+    {"name": "CompGCN + 7 edge types (A100)", "mean_r": 0.255, "finding": "PPI magnitude 2x all other types"},
+    {"name": "CompGCN + Geneformer (A100)", "mean_r": 0.255, "finding": "Gate 0.16 Geneformer, model ignores it"},
+    {"name": "Heterogeneous 7-type", "mean_r": 0.184, "finding": "Over-parameterised"},
+    {"name": "End-to-end variant integration", "mean_r": 0.118, "finding": "Insufficient training signal"}
+  ]
+}

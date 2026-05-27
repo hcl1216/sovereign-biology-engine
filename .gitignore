@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pt
+*.pkl
+*.egg-info/
+.ipynb_checkpoints/
+*.zip
+*.tar.gz
+.DS_Store
